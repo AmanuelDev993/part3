@@ -9,6 +9,5 @@ Exercises and projects for **Part 3: Programming a server with NodeJS and Expres
 ## Topics Covered
 
 - Building web servers with Node.js and Express
-- RESTful API design and middleware (Morgan)
+- RESTful API design and middleware
 - Deploying applications to the internet (Render)
-- Connecting a backend to a MongoDB database
