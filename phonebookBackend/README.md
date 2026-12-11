@@ -5,8 +5,6 @@ A simple RESTful API built with Node.js and Express for managing phonebook conta
 ## Live Demo
 
 - **API Base URL:** [https://part3-mvn9.onrender.com](https://part3-mvn9.onrender.com)
-- **Persons Endpoint:** [https://onrender.com](https://onrender.com)
-- **Info Endpoint:** [https://onrender.com](https://onrender.com)
 
 ## API Endpoints
 
