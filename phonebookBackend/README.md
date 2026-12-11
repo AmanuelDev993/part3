@@ -1,14 +1,12 @@
-# Part 3 - Phonebook Backend
+# Phonebook Backend
 
-A simple RESTful API built with Node.js and Express for managing phonebook contacts (Full Stack Open Part 3).
+A simple RESTful API built with Node.js and Express for managing phonebook contacts.
 
+## Live Demo
 
-## Project Structure
-
-```text
-part3/
-└── phonebookBackend/   # Express server & API routes
-```
+- **API Base URL:** [https://part3-mvn9.onrender.com](https://part3-mvn9.onrender.com)
+- **Persons Endpoint:** [https://onrender.com](https://onrender.com)
+- **Info Endpoint:** [https://onrender.com](https://onrender.com)
 
 ## API Endpoints
 
@@ -20,21 +18,16 @@ part3/
 
 ## Setup & Run Locally
 
-1. **Navigate to the backend folder:**
-   ```bash
-   cd phonebookBackend
-   ```
-
-2. **Install dependencies:**
+1. **Install dependencies:**
    ```bash
    npm install
    ```
 
-3. **Start the server:**
+2. **Start the server:**
    ```bash
    npm start
    ```
    *(For development with auto-reload, run `npm run dev`)*
 
-4. **Access the API:**
+3. **Access the API:**
    The server runs on `http://localhost:3001`.
