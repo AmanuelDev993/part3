@@ -4,7 +4,7 @@ Exercises and projects for **Part 3: Programming a server with NodeJS and Expres
 
 ## Contents
 
-- **[phonebookBackend](./phonebookBackend)** - RESTful phonebook API built with Node.js, Express, and MongoDB (Mongoose). ([Live Demo](https://onrender.com))
+- **[phonebookBackend](./phonebookBackend)** - RESTful phonebook API built with Node.js, Express, and MongoDB (Mongoose).
 
 ## Topics Covered
 
