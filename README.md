@@ -13,3 +13,4 @@ Exercises and projects for **Part 3: Programming a server with NodeJS and Expres
 - Saving and querying data in MongoDB with Mongoose
 - Managing environment variables with `dotenv`
 - Deploying full-stack applications to the internet (Render)
+- Linting and enforcing code quality with ESLint

@@ -37,3 +37,12 @@ A RESTful API built with Node.js, Express, and MongoDB (Mongoose) for managing p
 
 4. **Access the API:**
    The server runs on `http://localhost:3001`.
+
+## Code Quality & Linting
+
+This project uses **ESLint** (`eslint.config.mjs`) with `@stylistic/eslint-plugin` to enforce consistent formatting and catch common errors (2-space indentation, single quotes, no semicolons, strict equality `===`, and Unix line endings).
+
+To run the linter:
+```bash
+npm run lint
+```
